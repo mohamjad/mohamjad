@@ -4,7 +4,7 @@
 
 hi, i'm mohammed. currently:
 
-math major
+math and ivey student at uwo
 
 alpine guide
 
